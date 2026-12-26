@@ -1,25 +1,25 @@
 class Regatta < Formula
   desc "A fast, single-binary workspace for many git repos, built for humans and coding agents alike"
   homepage "https://github.com/sarvesh4396/regatta"
-  version "0.1.2"
+  version "0.1.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/sarvesh4396/regatta/releases/download/v0.1.2/regatta-aarch64-apple-darwin.tar.xz"
-      sha256 "4ef4377ff433abee7a5f598429f14ae983018aabbdd2c0c57fc9c4c12f869f91"
+      url "https://github.com/sarvesh4396/regatta/releases/download/v0.1.3/regatta-aarch64-apple-darwin.tar.xz"
+      sha256 "3cc351b3724fa507c71d49a84c56747d313b84c067c5b71f196af5e853eac4ed"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sarvesh4396/regatta/releases/download/v0.1.2/regatta-x86_64-apple-darwin.tar.xz"
-      sha256 "e5f3f1c4c01dc03b8c23df079f3543f8ed26f5dc788e442a3b91f615f47638ee"
+      url "https://github.com/sarvesh4396/regatta/releases/download/v0.1.3/regatta-x86_64-apple-darwin.tar.xz"
+      sha256 "31e47d581e5b207591a8dba4197f09d5a6e450e40e5bd0801e7173c5e6dd40b0"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/sarvesh4396/regatta/releases/download/v0.1.2/regatta-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4af5fd18b9bc09a8354589f2186846b5a337504e220cff085c1adc41ceba15d9"
+      url "https://github.com/sarvesh4396/regatta/releases/download/v0.1.3/regatta-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "24e2dcc88eb1c01893ab7259220261709a820e86e1416a89b5e65f166703c53e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/sarvesh4396/regatta/releases/download/v0.1.2/regatta-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d9565ad2a18b6eb1754c61132a7905d5fa45ea8b4e2204074f9c76e11f70cec4"
+      url "https://github.com/sarvesh4396/regatta/releases/download/v0.1.3/regatta-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5ad6ec197d26a93c99b5f188d01e2a77b9fed06b6eeb500dcc1a2f808f32037c"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
